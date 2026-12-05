@@ -1,10 +1,11 @@
 {
- "hub": "actions-runner",
- "ts": "2026-12-05 07:49:56",
- "status": "done",
- "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
- "rules_followed": true
+ "kind": "vet-line",
+ "added": [
+  {
+   "skill": "gen_experiments_sql",
+   "repo": "elabftw/elabftw",
+   "sha256": "1700bb9eac6007a8"
+  }
+ ],
+ "ts": "2026-12-05 14:15:21"
 }

@@ -14673,7 +14673,25 @@
    ],
    "registered": "2026-11-21 15:47:16",
    "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "gen_experiments_sql",
+   "source_file": "src/tools/gen-experiments-sql.py",
+   "source_repo": "elabftw/elabftw",
+   "license": "check repo",
+   "sha256": "1700bb9eac6007a8327c0d24ef59d55aa0077d7b90f8d1f1b817af70551bc273",
+   "lines": 193,
+   "first_line": "#!/usr/bin/env python3",
+   "imports": [
+    "argparse",
+    "datetime",
+    "hashlib",
+    "json",
+    "random"
+   ],
+   "registered": "2026-12-05 14:12:59",
+   "vetby": "hub-runner-v1"
   }
  ],
- "built": "2026-11-21 15:48:45"
+ "built": "2026-12-05 14:15:21"
 }
