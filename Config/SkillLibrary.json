@@ -14691,7 +14691,43 @@
    ],
    "registered": "2026-12-05 14:12:59",
    "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "HOLONOMIC_RECURRENCE",
+   "source_file": "..BRAMWELL_WORKSPACE/BRAM_CONVOS/HOLONOMIC_RECURRENCE.py",
+   "source_repo": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
+   "license": "check repo",
+   "sha256": "8e88e772ab225c6b9f7c57896e3ce906ade8628fe34961e4629dc3effd9002d1",
+   "lines": 120,
+   "first_line": "#!/usr/bin/env python3",
+   "imports": [
+    "json",
+    "math",
+    "matplotlib",
+    "numpy"
+   ],
+   "registered": "2026-12-09 16:25:57",
+   "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "speaker_notes",
+   "source_file": "bbb-libreoffice/speaker-notes/speaker-notes.py",
+   "source_repo": "bigbluebutton/bigbluebutton",
+   "license": "check repo",
+   "sha256": "57f214709f9e201890df918997c19eb6ae7f43c9877e37b12960ca7b174bdf78",
+   "lines": 369,
+   "first_line": "# Converts a presentation to PDF and saves the speaker notes of every visible",
+   "imports": [
+    "json",
+    "os",
+    "shutil",
+    "sys",
+    "time",
+    "uno"
+   ],
+   "registered": "2026-12-09 16:27:57",
+   "vetby": "hub-runner-v1"
   }
  ],
- "built": "2026-12-05 14:15:21"
+ "built": "2026-12-09 16:28:59"
 }
