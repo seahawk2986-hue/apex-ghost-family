@@ -1,16 +1,29 @@
 {
- "kind": "vet-line",
- "added": [
+ "hub": "actions-runner",
+ "ts": "2026-12-10 03:06:16",
+ "status": "done",
+ "lifecycle": "done",
+ "requested": 60,
+ "ok": 55,
+ "mines": [
   {
-   "skill": "HOLONOMIC_RECURRENCE",
-   "repo": "Satobloc/SAT_THEORY_ARCHIVE_2023-25",
-   "sha256": "8e88e772ab225c6b"
+   "repo": "keithpotz/CrashCatch",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "e8b2504d8d498530"
   },
   {
-   "skill": "speaker_notes",
-   "repo": "bigbluebutton/bigbluebutton",
-   "sha256": "57f214709f9e2018"
+   "repo": "vinniefalco/DSPFilters",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "fea99d932d828c60"
+  },
+  {
+   "repo": "ruffle-rs/ruffle",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "b72500773158dcba"
   }
  ],
- "ts": "2026-12-09 16:28:59"
+ "rules_followed": true
 }
