@@ -1,10 +1,89 @@
 {
  "hub": "actions-runner",
- "ts": "2026-12-10 22:49:28",
+ "ts": "2026-12-11 15:10:51",
  "status": "done",
  "lifecycle": "done",
  "requested": 60,
- "ok": 59,
- "mines": [],
+ "ok": 58,
+ "mines": [
+  {
+   "repo": "MindWorkAI/AI-Studio",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "700ff708e55f0e47"
+  },
+  {
+   "repo": "snesrev/zelda3",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "1e0c51d450b2638e"
+  },
+  {
+   "repo": "nothings/stb",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "22cca8fc02bed069"
+  },
+  {
+   "repo": "iryoku/smaa",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "2e9c8e68ff718322"
+  },
+  {
+   "repo": "RAAAAAGEEEEE/vuntum-mcp",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "e54c53ca9a6a0d9a"
+  },
+  {
+   "repo": "ashlrai/lexicon",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "56a61df2f64f4bb9"
+  },
+  {
+   "repo": "zhxunzh84/rea-dino-reverse-engineering",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "4e275c62fd996eda"
+  },
+  {
+   "repo": "Dvurechensky/Browser.Reverse.Engineering.Toolkit",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "ac19256a93f198f9"
+  },
+  {
+   "repo": "HumanSecurity/restringer",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "223c942b06ecdb49"
+  },
+  {
+   "repo": "N0zoM1z0/th08",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "66c4a9ceb1ac7b99"
+  },
+  {
+   "repo": "troyedwardsjr/z2rs",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "7b3bf6681bb7b7fd"
+  },
+  {
+   "repo": "sciaschi/CBFD-Recompiled",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "384c5062a89768c9"
+  },
+  {
+   "repo": "jhaizhou-ops/d2r-mobile",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "d1bb268c66e499c7"
+  }
+ ],
  "rules_followed": true
 }
