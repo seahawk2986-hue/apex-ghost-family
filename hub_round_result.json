@@ -1,88 +1,82 @@
 {
  "hub": "actions-runner",
- "ts": "2026-12-11 15:10:51",
+ "ts": "2026-12-12 09:37:45",
  "status": "done",
  "lifecycle": "done",
  "requested": 60,
- "ok": 58,
+ "ok": 60,
  "mines": [
   {
-   "repo": "MindWorkAI/AI-Studio",
+   "repo": "pungme/superagent-ios",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "700ff708e55f0e47"
+   "sha": "2964d9d103663a23"
   },
   {
-   "repo": "snesrev/zelda3",
+   "repo": "jktrn/astro-erudite",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "1e0c51d450b2638e"
+   "sha": "38b4b2fa5037ac59"
   },
   {
-   "repo": "nothings/stb",
+   "repo": "microsoft/VibeASR.cpp",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "22cca8fc02bed069"
+   "sha": "a04e88f7d4442da6"
   },
   {
-   "repo": "iryoku/smaa",
+   "repo": "inikolax/remiqora",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "2e9c8e68ff718322"
+   "sha": "812e279fc65a9f13"
   },
   {
-   "repo": "RAAAAAGEEEEE/vuntum-mcp",
+   "repo": "estebanstifli/OpenDub",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "e54c53ca9a6a0d9a"
+   "sha": "9eee6648e7a5dce9"
   },
   {
-   "repo": "ashlrai/lexicon",
+   "repo": "shadcn-ui/ui",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "56a61df2f64f4bb9"
+   "sha": "bb0869848a2063e4"
   },
   {
-   "repo": "zhxunzh84/rea-dino-reverse-engineering",
+   "repo": "leon-ai/leon",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "4e275c62fd996eda"
+   "sha": "4f10263f88ce0e73"
   },
   {
-   "repo": "Dvurechensky/Browser.Reverse.Engineering.Toolkit",
+   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "ac19256a93f198f9"
+   "sha": "052a6c2a7f363898"
   },
   {
-   "repo": "HumanSecurity/restringer",
+   "repo": "stablyai/orca",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "223c942b06ecdb49"
+   "sha": "b1997c12843d5bf6"
   },
   {
-   "repo": "N0zoM1z0/th08",
+   "repo": "Niekvdm/godot-plugins-gtml",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "66c4a9ceb1ac7b99"
+   "sha": "f8d40115a021b1d2"
   },
   {
-   "repo": "troyedwardsjr/z2rs",
+   "repo": "Orchestra-Research/AI-Research-SKILLs",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "7b3bf6681bb7b7fd"
+   "sha": "d5442649de72ecd3"
   },
   {
-   "repo": "sciaschi/CBFD-Recompiled",
+   "repo": "Rhymen/go-whatsapp",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "384c5062a89768c9"
-  },
-  {
-   "repo": "jhaizhou-ops/d2r-mobile",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "d1bb268c66e499c7"
+   "sha": "ba086a86c6ca8ea2"
   }
  ],
  "rules_followed": true
