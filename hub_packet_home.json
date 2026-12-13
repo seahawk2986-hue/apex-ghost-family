@@ -1,83 +1,107 @@
 {
- "digest": "a9ee3e17c96f74c2",
+ "digest": "8d44134e03448808",
  "hub": "actions-runner",
- "ts": "2026-12-12 09:37:45",
+ "ts": "2026-12-13 04:30:08",
  "status": "done",
  "lifecycle": "done",
  "requested": 60,
- "ok": 60,
+ "ok": 59,
  "mines": [
   {
-   "repo": "pungme/superagent-ios",
+   "repo": "obra/superpowers",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "2964d9d103663a23"
+   "sha": "94f302213aebc968"
   },
   {
-   "repo": "jktrn/astro-erudite",
+   "repo": "hyqzz/Solar-Wanderer",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "38b4b2fa5037ac59"
+   "sha": "e72b677c0a509460"
   },
   {
-   "repo": "microsoft/VibeASR.cpp",
+   "repo": "shashwatak/satellite-js",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "a04e88f7d4442da6"
+   "sha": "04305462c526b93b"
   },
   {
-   "repo": "inikolax/remiqora",
+   "repo": "zizmorcore/zizmor",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "812e279fc65a9f13"
+   "sha": "f8514e90a693fb6e"
   },
   {
-   "repo": "estebanstifli/OpenDub",
+   "repo": "ptsochantaris/emeltal",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "9eee6648e7a5dce9"
+   "sha": "fcc6b88ee45005d6"
   },
   {
-   "repo": "shadcn-ui/ui",
+   "repo": "ShelbyJenkins/llm_client",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "bb0869848a2063e4"
+   "sha": "336a5fbafde2f275"
   },
   {
-   "repo": "leon-ai/leon",
+   "repo": "SciSharp/LLamaSharp",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "4f10263f88ce0e73"
+   "sha": "1cd58c950d20c438"
   },
   {
-   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
+   "repo": "distantmagic/resonance",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "052a6c2a7f363898"
+   "sha": "14c7a316cd201aeb"
   },
   {
-   "repo": "stablyai/orca",
+   "repo": "Mobile-Artificial-Intelligence/maid",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "b1997c12843d5bf6"
+   "sha": "8e1526946a07c13a"
   },
   {
-   "repo": "Niekvdm/godot-plugins-gtml",
+   "repo": "a-ghorbani/pocketpal-ai",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "f8d40115a021b1d2"
+   "sha": "2862fa994de421f8"
   },
   {
-   "repo": "Orchestra-Research/AI-Research-SKILLs",
+   "repo": "LostRuins/koboldcpp",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "d5442649de72ecd3"
+   "sha": "dcd792350f3cb269"
   },
   {
-   "repo": "Rhymen/go-whatsapp",
+   "repo": "semperai/amica",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "ba086a86c6ca8ea2"
+   "sha": "4ae21443421c984a"
+  },
+  {
+   "repo": "yoshoku/llama_cpp.rb",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "557f49ce5ea18981"
+  },
+  {
+   "repo": "Uzaaft/awesome-libghostty",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "35955614cf9c3282"
+  },
+  {
+   "repo": "N0zoM1z0/th04",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "c929a6cb4e410dc9"
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "d473ec78a64aefae"
   }
  ],
  "rules_followed": true

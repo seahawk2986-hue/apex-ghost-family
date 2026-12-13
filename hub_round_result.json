@@ -1,16 +1,107 @@
 {
- "kind": "vet-line",
- "added": [
+ "hub": "actions-runner",
+ "ts": "2026-12-13 04:30:08",
+ "status": "done",
+ "lifecycle": "done",
+ "requested": 60,
+ "ok": 59,
+ "mines": [
   {
-   "skill": "sync_shelfmark",
-   "repo": "TheWicklowWolf/BookBounty",
-   "sha256": "dc8a33d2b7ed1f75"
+   "repo": "obra/superpowers",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "94f302213aebc968"
   },
   {
-   "skill": "__init__",
-   "repo": "TheWicklowWolf/BookBounty",
-   "sha256": "bf40db198105c74b"
+   "repo": "hyqzz/Solar-Wanderer",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "e72b677c0a509460"
+  },
+  {
+   "repo": "shashwatak/satellite-js",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "04305462c526b93b"
+  },
+  {
+   "repo": "zizmorcore/zizmor",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "f8514e90a693fb6e"
+  },
+  {
+   "repo": "ptsochantaris/emeltal",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "fcc6b88ee45005d6"
+  },
+  {
+   "repo": "ShelbyJenkins/llm_client",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "336a5fbafde2f275"
+  },
+  {
+   "repo": "SciSharp/LLamaSharp",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "1cd58c950d20c438"
+  },
+  {
+   "repo": "distantmagic/resonance",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "14c7a316cd201aeb"
+  },
+  {
+   "repo": "Mobile-Artificial-Intelligence/maid",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "8e1526946a07c13a"
+  },
+  {
+   "repo": "a-ghorbani/pocketpal-ai",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "2862fa994de421f8"
+  },
+  {
+   "repo": "LostRuins/koboldcpp",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "dcd792350f3cb269"
+  },
+  {
+   "repo": "semperai/amica",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "4ae21443421c984a"
+  },
+  {
+   "repo": "yoshoku/llama_cpp.rb",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "557f49ce5ea18981"
+  },
+  {
+   "repo": "Uzaaft/awesome-libghostty",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "35955614cf9c3282"
+  },
+  {
+   "repo": "N0zoM1z0/th04",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "c929a6cb4e410dc9"
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "d473ec78a64aefae"
   }
  ],
- "ts": "2026-12-13 00:01:35"
+ "rules_followed": true
 }
