@@ -14727,7 +14727,43 @@
    ],
    "registered": "2026-12-09 16:27:57",
    "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "sync_shelfmark",
+   "source_file": "scripts/sync_shelfmark.py",
+   "source_repo": "TheWicklowWolf/BookBounty",
+   "license": "check repo",
+   "sha256": "dc8a33d2b7ed1f758ed3162aa14becd5566b581d76d61ff28df68a493e0a6cd7",
+   "lines": 182,
+   "first_line": "#!/usr/bin/env python3",
+   "imports": [
+    "argparse",
+    "ast",
+    "hashlib",
+    "json",
+    "shutil",
+    "sys",
+    "tempfile",
+    "zipfile"
+   ],
+   "registered": "2026-12-13 00:00:48",
+   "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "__init__",
+   "source_file": "src/engine/__init__.py",
+   "source_repo": "TheWicklowWolf/BookBounty",
+   "license": "check repo",
+   "sha256": "bf40db198105c74b109fa508d64170e5cad0cc6f2b4b7b946b8dee47020e3085",
+   "lines": 16,
+   "first_line": "import os",
+   "imports": [
+    "os",
+    "sys"
+   ],
+   "registered": "2026-12-13 00:00:48",
+   "vetby": "hub-runner-v1"
   }
  ],
- "built": "2026-12-09 16:28:59"
+ "built": "2026-12-13 00:01:35"
 }

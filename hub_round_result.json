@@ -1,83 +1,16 @@
 {
- "hub": "actions-runner",
- "ts": "2026-12-12 09:37:45",
- "status": "done",
- "lifecycle": "done",
- "requested": 60,
- "ok": 60,
- "mines": [
+ "kind": "vet-line",
+ "added": [
   {
-   "repo": "pungme/superagent-ios",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "2964d9d103663a23"
+   "skill": "sync_shelfmark",
+   "repo": "TheWicklowWolf/BookBounty",
+   "sha256": "dc8a33d2b7ed1f75"
   },
   {
-   "repo": "jktrn/astro-erudite",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "38b4b2fa5037ac59"
-  },
-  {
-   "repo": "microsoft/VibeASR.cpp",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "a04e88f7d4442da6"
-  },
-  {
-   "repo": "inikolax/remiqora",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "812e279fc65a9f13"
-  },
-  {
-   "repo": "estebanstifli/OpenDub",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "9eee6648e7a5dce9"
-  },
-  {
-   "repo": "shadcn-ui/ui",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "bb0869848a2063e4"
-  },
-  {
-   "repo": "leon-ai/leon",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "4f10263f88ce0e73"
-  },
-  {
-   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "052a6c2a7f363898"
-  },
-  {
-   "repo": "stablyai/orca",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "b1997c12843d5bf6"
-  },
-  {
-   "repo": "Niekvdm/godot-plugins-gtml",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "f8d40115a021b1d2"
-  },
-  {
-   "repo": "Orchestra-Research/AI-Research-SKILLs",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "d5442649de72ecd3"
-  },
-  {
-   "repo": "Rhymen/go-whatsapp",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "ba086a86c6ca8ea2"
+   "skill": "__init__",
+   "repo": "TheWicklowWolf/BookBounty",
+   "sha256": "bf40db198105c74b"
   }
  ],
- "rules_followed": true
+ "ts": "2026-12-13 00:01:35"
 }
