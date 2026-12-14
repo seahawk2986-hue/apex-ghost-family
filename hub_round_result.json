@@ -1,88 +1,28 @@
 {
  "hub": "actions-runner",
- "ts": "2026-12-13 21:41:55",
+ "ts": "2026-12-14 14:11:14",
  "status": "done",
  "lifecycle": "done",
  "requested": 60,
- "ok": 55,
+ "ok": 58,
  "mines": [
   {
-   "repo": "p4kl0nc4t/kyros",
+   "repo": "TheWicklowWolf/BookBounty",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "cee2ecd368a9c0dd"
+   "sha": "f2bcc7693f13543c"
   },
   {
-   "repo": "AaronWong1999/hermesclaw",
+   "repo": "NVIDIA/ontology-sql-eval",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "977fec254f6a701c"
+   "sha": "66cb2fa147f2e69f"
   },
   {
-   "repo": "AkashNaickar/crdb-sample-frontend",
+   "repo": "defai-digital/ax-code-desktop",
    "tier": "MINE",
    "evidence": "README declares MIT",
-   "sha": "edae86c95bd70cba"
-  },
-  {
-   "repo": "jehna/humanify",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "bc3bedb74e16bc12"
-  },
-  {
-   "repo": "coinbase/coinbase-exchange-node",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "2da90e29f73778e2"
-  },
-  {
-   "repo": "gunvirranu/perturb",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "c578eb1409b8fb83"
-  },
-  {
-   "repo": "actions/dependency-review-action",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "dbbd75a5e1bc2bd6"
-  },
-  {
-   "repo": "mudler/LocalAI",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "c90fd90e513fd309"
-  },
-  {
-   "repo": "better-auth/better-auth",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "f66803e0697a6d42"
-  },
-  {
-   "repo": "paazmaya/shuji",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "2c234c57dcaa7f4e"
-  },
-  {
-   "repo": "microsoft/vssetup.powershell",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "3ced36f6e6cf5f06"
-  },
-  {
-   "repo": "phronmophobic/llama.clj",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "e10fd0073f476790"
-  },
-  {
-   "repo": "KytyPS5/KytyPS5",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "b20d3a8220219735"
+   "sha": "b8f66d2ef34601eb"
   }
  ],
  "rules_followed": true
