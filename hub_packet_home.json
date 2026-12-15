@@ -1,30 +1,11 @@
 {
- "digest": "86d4d55a88e52b72",
+ "digest": "66fe871b19d434ff",
  "hub": "actions-runner",
- "ts": "2026-12-14 14:11:14",
+ "ts": "2026-12-15 13:58:22",
  "status": "done",
  "lifecycle": "done",
  "requested": 60,
- "ok": 58,
- "mines": [
-  {
-   "repo": "TheWicklowWolf/BookBounty",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "f2bcc7693f13543c"
-  },
-  {
-   "repo": "NVIDIA/ontology-sql-eval",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "66cb2fa147f2e69f"
-  },
-  {
-   "repo": "defai-digital/ax-code-desktop",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "b8f66d2ef34601eb"
-  }
- ],
+ "ok": 59,
+ "mines": [],
  "rules_followed": true
 }
