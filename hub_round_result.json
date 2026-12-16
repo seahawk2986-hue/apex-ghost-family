@@ -1,11 +1,10 @@
 {
- "kind": "vet-line",
- "added": [
-  {
-   "skill": "check_layers",
-   "repo": "prusa3d/PrusaSlicer",
-   "sha256": "75f73591a37ca9e9"
-  }
- ],
- "ts": "2026-12-16 18:54:30"
+ "hub": "actions-runner",
+ "ts": "2026-12-16 21:06:11",
+ "status": "done",
+ "lifecycle": "done",
+ "requested": 13,
+ "ok": 10,
+ "mines": [],
+ "rules_followed": true
 }
