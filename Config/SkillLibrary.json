@@ -14779,7 +14779,25 @@
    ],
    "registered": "2026-12-16 18:52:12",
    "vetby": "hub-runner-v1"
+  },
+  {
+   "skill": "build_ai_triage_index",
+   "source_file": ".github/scripts/build-ai-triage-index.py",
+   "source_repo": "mono/SkiaSharp",
+   "license": "check repo",
+   "sha256": "df95865a7ae7bcce5e6024a7b5f5aca72803270d303bd465c825b0b584b77469",
+   "lines": 113,
+   "first_line": "#!/usr/bin/env python3",
+   "imports": [
+    "argparse",
+    "json",
+    "os",
+    "sys",
+    "urllib"
+   ],
+   "registered": "2026-12-18 11:12:23",
+   "vetby": "hub-runner-v1"
   }
  ],
- "built": "2026-12-16 18:54:30"
+ "built": "2026-12-18 11:13:24"
 }

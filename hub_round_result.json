@@ -1,10 +1,11 @@
 {
- "hub": "actions-runner",
- "ts": "2026-12-18 05:26:49",
- "status": "done",
- "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
- "rules_followed": true
+ "kind": "vet-line",
+ "added": [
+  {
+   "skill": "build_ai_triage_index",
+   "repo": "mono/SkiaSharp",
+   "sha256": "df95865a7ae7bcce"
+  }
+ ],
+ "ts": "2026-12-18 11:13:24"
 }
