@@ -1,11 +1,18 @@
 {
- "digest": "66d227bdb1d309fc",
+ "digest": "522499a112312ab9",
  "hub": "actions-runner",
- "ts": "2026-12-20 05:04:39",
+ "ts": "2026-12-20 12:21:49",
  "status": "done",
  "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
+ "requested": 60,
+ "ok": 49,
+ "mines": [
+  {
+   "repo": "ETLCPP/etl",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "286a3041456d2834"
+  }
+ ],
  "rules_followed": true
 }
