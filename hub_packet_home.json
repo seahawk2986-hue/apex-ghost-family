@@ -1,11 +1,66 @@
 {
- "digest": "f277f9b77f9a33e1",
+ "digest": "d6b125837b8d6c94",
  "hub": "actions-runner",
- "ts": "2026-12-21 05:43:50",
+ "ts": "2026-12-21 15:27:59",
  "status": "done",
  "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
+ "requested": 60,
+ "ok": 51,
+ "mines": [
+  {
+   "repo": "ekg/vcflib",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "844371468ae93fab"
+  },
+  {
+   "repo": "p-ranav/argparse",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "63cf0d9102a78020"
+  },
+  {
+   "repo": "jupyter-xeus/cpp-terminal",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "8eb309d6f4691864"
+  },
+  {
+   "repo": "jcwangxp/Crossline",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "80b9ddc6b66b9f89"
+  },
+  {
+   "repo": "evgenykislov/ctrl-c",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "b428fb8a902f08b8"
+  },
+  {
+   "repo": "p-ranav/indicators",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "b017912cc16bf24b"
+  },
+  {
+   "repo": "a-n-t-h-o-n-y/TermOx",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "d28ea6c3d8824a3b"
+  },
+  {
+   "repo": "google/brotli",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "e45155f191dab9d8"
+  },
+  {
+   "repo": "ariya/FastLZ",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "3255d47f1d5854f8"
+  }
+ ],
  "rules_followed": true
 }
