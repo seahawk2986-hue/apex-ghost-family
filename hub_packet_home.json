@@ -1,11 +1,48 @@
 {
- "digest": "7f7557efd95d5012",
+ "digest": "beb8cdd07d518740",
  "hub": "actions-runner",
- "ts": "2026-12-22 00:38:54",
+ "ts": "2026-12-22 14:05:25",
  "status": "done",
  "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
+ "requested": 60,
+ "ok": 52,
+ "mines": [
+  {
+   "repo": "max0x7ba/atomic_queue",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "0547133636b7ced8"
+  },
+  {
+   "repo": "mtmucha/coros",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "d96aaad19a97713c"
+  },
+  {
+   "repo": "facebookincubator/dispenso",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "ee7c4c07d4e93960"
+  },
+  {
+   "repo": "vincent212/kaspar-hft",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "e27e30707ed4c857"
+  },
+  {
+   "repo": "taskflow/taskflow",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "02e9121bbbbf548b"
+  },
+  {
+   "repo": "ddemidov/vexcl",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "7ad0fc8661da082a"
+  }
+ ],
  "rules_followed": true
 }
