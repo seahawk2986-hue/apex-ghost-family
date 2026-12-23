@@ -1,78 +1,11 @@
 {
- "digest": "43d8496b61f48368",
+ "digest": "3b989af704eea57e",
  "hub": "actions-runner",
- "ts": "2026-12-23 13:52:05",
+ "ts": "2026-12-23 22:59:07",
  "status": "done",
  "lifecycle": "done",
- "requested": 60,
- "ok": 56,
- "mines": [
-  {
-   "repo": "stephenberry/glaze",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "5b73902e456b0892"
-  },
-  {
-   "repo": "kuzudb/kuzu",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "4d9a55c3ddbeb99c"
-  },
-  {
-   "repo": "LadybugDB/ladybug",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "fd63d1d567700ecc"
-  },
-  {
-   "repo": "pganalyze/libpg_query",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "a350c618475f1caf"
-  },
-  {
-   "repo": "getml/sqlgen",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "acdaa76324c7bb8b"
-  },
-  {
-   "repo": "SRombauts/SQLiteCpp",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "98574e52ff5838c5"
-  },
-  {
-   "repo": "SqliteModernCpp/sqlite_modern_cpp",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "381322b5ae1a46bd"
-  },
-  {
-   "repo": "fnc12/sqlite_orm",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "9e2cd521e2270b09"
-  },
-  {
-   "repo": "TileDB-Inc/TileDB",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "7a609b4d690afa44"
-  },
-  {
-   "repo": "trilogy-libraries/trilogy",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "037cd33963b70191"
-  },
-  {
-   "repo": "bombela/backward-cpp",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "41e75fc0d7e5017f"
-  }
- ],
+ "requested": 0,
+ "ok": 0,
+ "mines": [],
  "rules_followed": true
 }
