@@ -1,29 +1,10 @@
 {
  "hub": "actions-runner",
- "ts": "2026-12-24 06:09:25",
+ "ts": "2026-12-24 13:56:08",
  "status": "done",
  "lifecycle": "done",
- "requested": 60,
- "ok": 55,
- "mines": [
-  {
-   "repo": "keithpotz/CrashCatch",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "e8b2504d8d498530"
-  },
-  {
-   "repo": "vinniefalco/DSPFilters",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "fea99d932d828c60"
-  },
-  {
-   "repo": "ruffle-rs/ruffle",
-   "tier": "MINE",
-   "evidence": "README declares MIT",
-   "sha": "b72500773158dcba"
-  }
- ],
+ "requested": 0,
+ "ok": 0,
+ "mines": [],
  "rules_followed": true
 }
