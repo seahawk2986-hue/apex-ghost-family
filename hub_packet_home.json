@@ -1,11 +1,48 @@
 {
- "digest": "8c46621dc26a4ab6",
+ "digest": "8328110f8e08db67",
  "hub": "actions-runner",
- "ts": "2026-12-26 05:56:10",
+ "ts": "2026-12-26 13:08:50",
  "status": "done",
  "lifecycle": "done",
- "requested": 0,
- "ok": 0,
- "mines": [],
+ "requested": 60,
+ "ok": 28,
+ "mines": [
+  {
+   "repo": "jktrn/astro-erudite",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "38b4b2fa5037ac59"
+  },
+  {
+   "repo": "microsoft/VibeASR.cpp",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "a04e88f7d4442da6"
+  },
+  {
+   "repo": "leon-ai/leon",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "18a3ad0869ef5678"
+  },
+  {
+   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "052a6c2a7f363898"
+  },
+  {
+   "repo": "Niekvdm/godot-plugins-gtml",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "f8d40115a021b1d2"
+  },
+  {
+   "repo": "Rhymen/go-whatsapp",
+   "tier": "MINE",
+   "evidence": "README declares MIT",
+   "sha": "ba086a86c6ca8ea2"
+  }
+ ],
  "rules_followed": true
 }
